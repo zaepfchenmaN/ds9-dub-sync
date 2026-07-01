@@ -1,0 +1,17 @@
+# Manuelles Mapping (Fallback). Format:  en_dateiname;de_dateiname
+# Kopieren nach  mapping.csv  und anpassen. Zeilen mit # sind Kommentare.
+#
+# Nur noetig, wenn:
+#  (a) die automatische SxxExx-Zuordnung nicht greift, ODER
+#  (b) Quelldateien inhaltlich vertauscht/falsch benannt sind.
+#
+# Realer Fund aus dem DS9-Projekt: zwei deutsche DVDRips waren gegenueber ihrer
+# Episodennummer vertauscht (per Kreuzkorrelation der englischen Ankerspuren
+# entdeckt – die "richtige" Nummer korrelierte auf Rauschniveau, die vertauschte
+# mit q>100). Fix ohne Umbenennung durch Ueber-Kreuz-Mapping:
+#
+# ShowName S01E03 - Titel-A - <en-release>.mkv;ShowName.S01E04.German.<de-release>.mkv
+# ShowName S01E04 - Titel-B - <en-release>.mkv;ShowName.S01E03.German.<de-release>.mkv
+#
+# Tipp: bei "zu wenige verwertbare Korrelationsfenster" fuer eine Folge zuerst
+# einen Tausch mit der Nachbarfolge pruefen (xcorr.py ueber Kreuz laufen lassen).

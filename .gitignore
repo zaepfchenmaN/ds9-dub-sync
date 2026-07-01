@@ -1,0 +1,32 @@
+# Lokale Konfiguration (aus config.example.sh erstellen)
+config.sh
+config_s*.sh
+mapping.csv
+
+# Laufzeit-Artefakte
+tmp/
+logs/
+_out/
+out/
+__pycache__/
+*.pyc
+
+# Zwischendateien der Pipeline
+*.wav
+*.plan
+*.mka
+
+# Medien (niemals einchecken – Urheberrecht!)
+*.mkv
+*.avi
+*.mp4
+*.m4v
+*.ts
+*.ac3
+*.flac
+*.idx
+*.sub
+
+# OS
+.DS_Store
+Thumbs.db
